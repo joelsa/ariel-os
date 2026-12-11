@@ -1,0 +1,21 @@
+src/ariel-os-hal/src/hal/define_peripherals.rs
+  s_278836793f7702::t_4a621be068567a 188-190,192,196-201,203,209
+  s_278836793f7702::t_02faa8dc30bcbc 261-262,264,267,269,271-272,275-277
+  s_278836793f7702::t_ed0d53ebcb4f34 266,268,270,274
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b8efd07e3ef613db2592aa38e0c1476658016c67",
+  "prompts": {},
+  "sessions": {
+    "s_278836793f7702": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "39877f00-9509-4c3d-9300-375c533d688d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
