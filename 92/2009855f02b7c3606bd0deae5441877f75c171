@@ -1,0 +1,20 @@
+src/ariel-os-hal/src/hal/define_peripherals.rs
+  s_8c205e39a6a7b1::t_adbb9c9095592d 221
+  s_8c205e39a6a7b1::t_c81794e4562379 178-180,190,192,220,225,254-257
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "922009855f02b7c3606bd0deae5441877f75c171",
+  "prompts": {},
+  "sessions": {
+    "s_8c205e39a6a7b1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d000ea89-873a-40e3-8974-74cb296f1c88",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Joël Schulz-Andres <joel@systemscape.de>"
+    }
+  }
+}
